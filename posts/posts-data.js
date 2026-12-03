@@ -26,7 +26,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "22",
     "image": "assets/images/yellow%20tape%20of%20mind.webp",
-    "wordCount": 546,
+    "wordCount": 549,
     "date": "2026-10-18T21:52:41.566Z",
     "empty": false
   },
@@ -281,7 +281,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "20",
     "image": "assets/images/the%20magic%20inside.webp",
-    "wordCount": 1250,
+    "wordCount": 1254,
     "date": "2026-07-30T14:53:51.951Z",
     "empty": false
   },
@@ -296,7 +296,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "19",
     "image": "assets/images/depression.webp",
-    "wordCount": 1179,
+    "wordCount": 1209,
     "date": "2026-07-30T14:25:38.173Z",
     "empty": false
   },
@@ -341,7 +341,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "18",
     "image": "assets/images/pure%20rage.webp",
-    "wordCount": 993,
+    "wordCount": 1034,
     "date": "2026-07-30T14:20:16.294Z",
     "empty": false
   },
@@ -355,7 +355,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "contentType": "story",
     "series": "هانس و جان",
     "episode": "17",
-    "image": "",
+    "image": "assets/images/calmness%20in%20chaos.webp",
     "wordCount": 459,
     "date": "2026-07-30T14:16:52.000Z",
     "empty": false
@@ -401,7 +401,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "16",
     "image": "assets/images/midnight%20talk.webp",
-    "wordCount": 558,
+    "wordCount": 563,
     "date": "2026-07-30T13:58:31.116Z",
     "empty": false
   },
@@ -476,7 +476,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "15",
     "image": "assets/images/dog%20and%20dragon.webp",
-    "wordCount": 1814,
+    "wordCount": 1837,
     "date": "2026-07-30T13:51:39.480Z",
     "empty": false
   },
@@ -566,7 +566,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "12",
     "image": "assets/images/exhaustion.webp",
-    "wordCount": 860,
+    "wordCount": 861,
     "date": "2026-07-30T07:29:46.000Z",
     "empty": false
   },
@@ -581,7 +581,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "14",
     "image": "assets/images/anti.webp",
-    "wordCount": 526,
+    "wordCount": 529,
     "date": "2026-07-30T07:29:46.000Z",
     "empty": false
   },
@@ -596,7 +596,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "13",
     "image": "assets/images/7%20minutes.webp",
-    "wordCount": 622,
+    "wordCount": 630,
     "date": "2026-07-30T07:29:46.000Z",
     "empty": false
   },
@@ -701,7 +701,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "11",
     "image": "assets/images/sharlot.webp",
-    "wordCount": 1450,
+    "wordCount": 1466,
     "date": "2026-07-29T22:25:27.945Z",
     "empty": false
   },
@@ -716,7 +716,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "10",
     "image": "",
-    "wordCount": 421,
+    "wordCount": 429,
     "date": "2026-07-29T22:15:37.408Z",
     "empty": false
   },
@@ -731,7 +731,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "9",
     "image": "",
-    "wordCount": 463,
+    "wordCount": 468,
     "date": "2026-07-29T22:11:14.668Z",
     "empty": false
   },
@@ -746,7 +746,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "8",
     "image": "assets/images/amy.webp",
-    "wordCount": 634,
+    "wordCount": 648,
     "date": "2026-07-29T22:08:20.172Z",
     "empty": false
   },
@@ -791,7 +791,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "7",
     "image": "",
-    "wordCount": 484,
+    "wordCount": 488,
     "date": "2026-07-29T21:55:15.659Z",
     "empty": false
   },
@@ -806,7 +806,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "6",
     "image": "",
-    "wordCount": 227,
+    "wordCount": 229,
     "date": "2026-07-29T21:53:23.674Z",
     "empty": false
   },
@@ -821,7 +821,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "5",
     "image": "",
-    "wordCount": 493,
+    "wordCount": 505,
     "date": "2026-07-29T21:52:26.618Z",
     "empty": false
   },
@@ -836,7 +836,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "4",
     "image": "",
-    "wordCount": 204,
+    "wordCount": 207,
     "date": "2026-07-29T21:51:08.557Z",
     "empty": false
   },
@@ -851,7 +851,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "3",
     "image": "",
-    "wordCount": 498,
+    "wordCount": 512,
     "date": "2026-07-29T21:39:28.915Z",
     "empty": false
   },
@@ -866,7 +866,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "2",
     "image": "",
-    "wordCount": 428,
+    "wordCount": 433,
     "date": "2026-07-29T21:35:56.522Z",
     "empty": false
   },
@@ -881,7 +881,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "series": "هانس و جان",
     "episode": "1",
     "image": "",
-    "wordCount": 639,
+    "wordCount": 648,
     "date": "2026-07-29T21:34:15.691Z",
     "empty": false
   },
@@ -970,7 +970,7 @@ window.COFFPEN_POSTS = Object.freeze([
     "contentType": "story",
     "series": "",
     "episode": "",
-    "image": "",
+    "image": "assets/images/drown.webp",
     "wordCount": 524,
     "date": "2026-07-29T20:23:47.546Z",
     "empty": false

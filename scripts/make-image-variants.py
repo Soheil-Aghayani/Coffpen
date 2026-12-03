@@ -7,8 +7,10 @@ For every cover image used at the top of a post in posts/*.html this makes
 Existing files are never overwritten. Requires Pillow. Run before scripts/sync-posts.js.
 """
 import glob
+import html
 import os
 import re
+import sys
 import urllib.parse
 
 from PIL import Image
@@ -22,7 +24,15 @@ def covers():
     found = set()
     for path in glob.glob(os.path.join(ROOT, 'posts', '*.html')):
         with open(path, encoding='utf8') as handle:
-            match = re.search(r'story-body[^>]*>\s*<div[^>]*><img src="\.\./assets/images/([^"]+)"', handle.read())
+            source = handle.read()
+        section = re.search(r'<meta\s+property=["\']article:section["\']\s+content=["\']([^"\']+)', source, re.I)
+        if section and html.unescape(section.group(1)) in ('دل‌نوشته', 'درون باطل'):
+            continue
+        match = re.search(
+            r'story-body[^>]*>(?:(?!</article>).)*?<img[^>]+src="\.\./assets/images/([^"]+)"',
+            source,
+            re.I | re.S,
+        )
         if match:
             found.add(urllib.parse.unquote(match.group(1)))
     return sorted(found)
@@ -36,7 +46,13 @@ def square(image, size):
 
 def main():
     made = 0
-    for cover in covers():
+    requested_covers = []
+    if sys.argv[1:2] == ['--only']:
+        requested_covers = [urllib.parse.unquote(value) for value in sys.argv[2:]]
+        if not requested_covers:
+            raise SystemExit('Pass at least one cover after --only.')
+    cover_list = requested_covers or covers()
+    for cover in cover_list:
         source = os.path.join(IMAGES, cover)
         if not os.path.exists(source):
             continue
