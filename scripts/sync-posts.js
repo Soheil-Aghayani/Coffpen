@@ -12,7 +12,7 @@ const archiveFile = path.join(root, 'archive.html');
 const seriesFile = path.join(root, 'series.html');
 const feedFile = path.join(root, 'feed.xml');
 const brandFile = path.join(root, 'coffpen.html');
-const assetVersion = '20260814-2';
+const assetVersion = '20261204-1';
 const telegramUrl = 'https://t.me/MeinWELD';
 const analyticsSnippet = '<script data-goatcounter="https://coffpen.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
 

@@ -3722,6 +3722,30 @@ html[data-reader-theme="dark"] .reader-book-page {
     transition: color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
 }
 
+.ambient-floating-trigger {
+    position: fixed;
+    z-index: 9998;
+    inset-block-start: 16px;
+    inset-inline-start: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--bg-modal);
+    box-shadow: var(--shadow-modal);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+.ambient-floating-trigger .ambient-trigger-btn {
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    border-radius: 10px;
+}
+
 .ambient-trigger-btn svg {
     width: 20px;
     height: 20px;
