@@ -2745,7 +2745,11 @@ function initAmbientAudio() {
                         '<span class="ambient-vol-icon">' + iconVolume + '</span>' +
                         '<span class="ambient-mute-icon" style="display:none;">' + iconMute + '</span>' +
                     '</button>' +
-                    '<input type="range" id="ambientVolumeSlider" class="ambient-volume-slider" min="0" max="100" value="' + Math.round(savedVol * 100) + '" aria-label="تنظیم بلندی صدا">' +
+                    '<div class="ambient-volume-control" dir="ltr">' +
+                        '<span class="ambient-volume-endpoint" aria-hidden="true">کم</span>' +
+                        '<input type="range" id="ambientVolumeSlider" class="ambient-volume-slider" dir="ltr" min="0" max="100" value="' + Math.round(savedVol * 100) + '" aria-label="بلندی صدا؛ چپ کم و راست زیاد">' +
+                        '<span class="ambient-volume-endpoint" aria-hidden="true">زیاد</span>' +
+                    '</div>' +
                 '</div>' +
             '</div>';
 

@@ -3931,6 +3931,22 @@ html[data-reader-theme="dark"] .reader-book-page {
     flex: 1;
 }
 
+.ambient-volume-control {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ambient-volume-endpoint {
+    color: var(--text-muted);
+    font-size: 7pt;
+    font-weight: 600;
+    white-space: nowrap;
+    user-select: none;
+}
+
 .ambient-mute-toggle {
     background: transparent;
     border: none;
@@ -3957,7 +3973,10 @@ html[data-reader-theme="dark"] .reader-book-page {
 .ambient-volume-slider {
     -webkit-appearance: none;
     appearance: none;
-    width: 100%;
+    direction: ltr;
+    flex: 1;
+    width: auto;
+    min-width: 0;
     height: 5px;
     border-radius: 999px;
     background: var(--bg-tag);
