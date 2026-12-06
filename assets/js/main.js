@@ -67,7 +67,13 @@ function cycleTheme() {
     setTheme(THEMES[nextIndex], true);
 }
 
+const siteBaseUrl = resolveSiteBaseUrl();
+
 function getSiteBaseUrl() {
+    return siteBaseUrl;
+}
+
+function resolveSiteBaseUrl() {
     const mainScript = Array.from(document.scripts).find(function (script) {
         return /\/assets\/js\/main(?:\.min)?\.js(?:\?|$)/.test(script.src);
     });
@@ -2653,8 +2659,7 @@ function writeReaderStorage(key, value) {
    Ambient Soundscape Player
    ========================================================================== */
 function initAmbientAudio() {
-    const navList = document.querySelector('.blackthemeBox > header nav ul');
-    if (!navList || document.getElementById('ambientTriggerBtn')) {
+    if (document.getElementById('ambientTriggerBtn')) {
         return;
     }
 
@@ -2696,12 +2701,8 @@ function initAmbientAudio() {
             iconTrigger +
         '</button>';
 
-    const themeBtn = navList.querySelector('.theme-toggle-btn');
-    if (themeBtn && themeBtn.closest('li')) {
-        navList.insertBefore(triggerLi, themeBtn.closest('li'));
-    } else {
-        navList.appendChild(triggerLi);
-    }
+    document.body.appendChild(triggerLi);
+    repositionAmbientTrigger();
 
     // 2. Mount Modal in body
     let modal = document.getElementById('ambientPlayerModal');
@@ -2821,7 +2822,7 @@ function initAmbientAudio() {
 
     function playAudio() {
         const audio = ensureAudio();
-        audio.src = tracks[savedTrack];
+        if (audio.src !== tracks[savedTrack]) audio.src = tracks[savedTrack];
         audio.volume = isMuted ? 0 : savedVol;
         audio.play().then(function () {
             updatePlayStateUI(true);

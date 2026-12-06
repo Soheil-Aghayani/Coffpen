@@ -12,8 +12,10 @@ const archiveFile = path.join(root, 'archive.html');
 const seriesFile = path.join(root, 'series.html');
 const feedFile = path.join(root, 'feed.xml');
 const brandFile = path.join(root, 'coffpen.html');
-const assetVersion = '20261204-2';
+const assetVersion = '20261207-1';
 const telegramUrl = 'https://t.me/MeinWELD';
+const libraryRuntime = '<script defer src="posts/posts-data.min.js?v=' + assetVersion + '"></script>\n' +
+    '<script defer src="assets/js/main.min.js?v=' + assetVersion + '"></script>\n';
 const analyticsSnippet = '<script data-goatcounter="https://coffpen.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
 
 const themeBootstrapScript = '<script>(function(){try{var t=localStorage.getItem("coffpen_theme");if(t&&["dark","light","sepia","forest","midnight","rose"].indexOf(t)!==-1){document.documentElement.setAttribute("data-theme",t);var c={"dark":"#0f1013","light":"#f5f6f8","sepia":"#f7f2ea","forest":"#0b1512","midnight":"#090e1a","rose":"#faf4f5"}[t];if(c){var m=document.querySelector(\'meta[name="theme-color"]\');if(m)m.setAttribute("content",c);}}}catch(e){}}());</script>';
@@ -775,7 +777,7 @@ function renderArchivePage(list) {
         '    </section></main>\n' +
         '    <footer class="archive-footer">کاف‌پن (Coffpen) — داستان کوتاه فارسی، مجموعه‌های داستانی و دل‌نوشته‌های سهیل آقایانی.</footer>\n' +
         '  </div>\n' +
-        '</body>\n' +
+        libraryRuntime + '</body>\n' +
         '</html>\n';
 }
 
@@ -854,7 +856,7 @@ function renderSeriesPage(list) {
         '  </style>\n</head>\n<body>\n' +
         '  <div class="series-shell"><header class="series-header"><div><p class="series-kicker">کتابخانهٔ کاف‌پن</p><h1>مجموعه‌های داستانی دنباله‌دار</h1><p>هر مجموعه را یک‌جا و به‌ترتیب ببینید؛ از تازه‌ترین قسمت شروع کنید یا به قسمت دلخواه بروید.</p></div><nav class="series-nav" aria-label="پیوندهای کاف‌پن"><a href="./">صفحهٔ اصلی</a><a href="archive.html">آرشیو کامل</a></nav></header>\n' +
         '    <main id="series-main" class="series-archive-list" aria-label="مجموعه‌های داستانی">' + cards + '</main>\n' +
-        '    <footer class="series-footer">کاف‌پن (Coffpen) — مجموعه‌های داستانی فارسیِ سهیل آقایانی.</footer></div>\n</body>\n</html>\n';
+        '    <footer class="series-footer">کاف‌پن (Coffpen) — مجموعه‌های داستانی فارسیِ سهیل آقایانی.</footer></div>\n' + libraryRuntime + '</body>\n</html>\n';
 }
 
 function renderBrandPage(list) {
@@ -926,7 +928,7 @@ function renderBrandPage(list) {
         '    <section class="brand-section"><h2>کافپن چیست؟</h2><p>کافپن یا سیاه و قلم یک دفتر آنلاین فارسی برای خواندن روایت‌های مستقل، قسمت‌های مجموعه‌های داستانی و یادداشت‌های شخصی است. متن‌ها بدون نیاز به حساب کاربری و با تمرکز بر خوانایی منتشر می‌شوند.</p><div class="brand-variants" aria-label="نام‌های دیگر کافپن"><span>کافپن</span><span>کاف‌پن</span><span>کاف پن</span><span>Coffpen</span><span>سیاه و قلم</span></div></section>\n' +
         '    <section class="brand-section"><h2>از کجا شروع کنم؟</h2><p>برای دیدن نوشته‌های تازه به صفحهٔ اصلی بروید؛ برای پیدا کردن یک عنوان قدیمی آرشیو را باز کنید و برای خواندن قسمت‌ها به‌ترتیب، صفحهٔ مجموعه‌های داستانی را ببینید.</p><nav class="brand-links" aria-label="صفحات اصلی کافپن"><a href="index.html">صفحهٔ اصلی</a><a href="archive.html">آرشیو نوشته‌ها</a><a href="series.html">مجموعه‌های داستانی</a><a href="about.html">دربارهٔ سهیل آقایانی</a></nav></section>\n' +
         '    <footer class="brand-footer">کافپن (کاف‌پن / Coffpen) — داستان کوتاه فارسی و دل‌نوشته‌های سهیل آقایانی.</footer>\n' +
-        '  </main>\n</body>\n</html>\n';
+        '  </main>\n' + libraryRuntime + '</body>\n</html>\n';
 }
 
 function renderFeedXml(list) {
